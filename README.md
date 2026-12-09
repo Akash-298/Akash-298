@@ -12,10 +12,10 @@
 - 👯 I’m looking to collaborate on **Interesting projects using MERN stack**
 
  <!-- Portfolio -->
-- 👨‍💻 Checkout my [Portfolio]( http://Akash-298.github.io) &nbsp; 
+- 👨‍💻 Checkout my [Portfolio]( http://uAkash-298.github.io) &nbsp; 
 
 <!-- Resume -->
--  <img width="20" src = "https://user-images.githubusercontent.com/66555692/190847273-1a125e30-6bb9-4221-916f-47ef6d774f58.png" > Checkout my [Resume](https://drive.google.com/file/d/1p4sebEV_btQMQUIodNFg904IqhUEgM6p/view?usp=sharing) &nbsp; 
+-  <img width="20" src = "https://uuser-images.githubusercontent.com/66555692/190847273-1a125e30-6bb9-4221-916f-47ef6d774f58.png" > Checkout my [Resume](https://drive.google.com/file/d/1p4sebEV_btQMQUIodNFg904IqhUEgM6p/view?usp=sharing) &nbsp; 
 
 - 💬 Ask me about **coding and art because that's what fascinates me**
 
